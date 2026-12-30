@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Focus Study</string>
+    <string name="focus_service_channel_name">Active Focus Session</string>
+    <string name="focus_service_channel_desc">Persistent notification while a Focus Study lock session is running.</string>
+    <string name="focus_service_notification_title">Focus Study session active</string>
+    <string name="focus_service_notification_text">Tap to return and complete your unlock challenge.</string>
+    <string name="focus_recovery_notification_title">Resume interrupted study session</string>
+    <string name="focus_recovery_notification_text">Your previous focus session is still active. Tap to return.</string>
+    <string name="accessibility_service_label">Focus Study Guard</string>
+    <string name="accessibility_service_description">Optional focus assistant that detects when you navigate away from an active Focus Study session and gently brings you back. It never reads typed passwords, never intercepts emergency calls or System Settings, and can be disabled anytime.</string>
+    <string name="overlay_return_title">Focus Session Active</string>
+    <string name="overlay_return_message">Complete your unlock challenge inside Focus Study to finish this session.</string>
+    <string name="overlay_return_action">Return to Study</string>
+    <string name="overlay_emergency_action">Emergency Exit</string>
+</resources>

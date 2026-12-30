@@ -1,0 +1,6 @@
+{
+  "name": "Focus Study",
+  "description": "Offline-first bilingual (English & Persian) AI study-lock Android app with task-based unlocking, PDF question generation, and focus protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
